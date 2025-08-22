@@ -1,0 +1,9 @@
+﻿services:
+  paymentapidemo.service:
+    image: paymentapidemo.service
+    build:
+      context: .
+      dockerfile: PaymentApiDemo.Service/Dockerfile
+      
+    environment:
+      - JWT_TOKEN
